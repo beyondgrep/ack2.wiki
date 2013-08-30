@@ -3,6 +3,9 @@ This page will detail feature plans for Ack 2.1.  This feature list isn't final 
 ## Unicode Support
 
   * See #120
+  * See #344
+  * See #350
+  * See #355
 
 ## Plugins
 
