@@ -6,6 +6,7 @@ This page will detail feature plans for Ack 2.1.  This feature list isn't final 
   * See #344
   * See #350
   * See #355
+  * See #437
 
 ## Plugins
 
