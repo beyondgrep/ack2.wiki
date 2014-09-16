@@ -2,3 +2,6 @@
   - How much overhead do we incur from climbing up the directory tree, looking for a project ackrc every time?
   - Can we make use of `d_type` in `readdir` to eliminate calls to `stat`?
   - Why does searching a single large file specified on the command line take so long?
+  - Test more things in timing script
+    - Large files (with and without matches)
+    - Context (`-A`, `-B`, `-C`)
