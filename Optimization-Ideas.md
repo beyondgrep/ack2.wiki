@@ -5,3 +5,4 @@
   - Test more things in timing script
     - Large files (with and without matches)
     - Context (`-A`, `-B`, `-C`)
+  - Move hot code sections into an optional XS module
