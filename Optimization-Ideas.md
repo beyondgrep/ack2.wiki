@@ -7,3 +7,4 @@
     - Context (`-A`, `-B`, `-C`)
   - Move hot code sections into an optional XS module
   - Move `$opt->{...}` accesses into global/module-level/dynamic variables
+  - `MatchGroup` (ala `IsGroup`)
