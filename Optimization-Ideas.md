@@ -5,6 +5,7 @@
   - Test more things in timing script
     - Large files (with and without matches)
     - Context (`-A`, `-B`, `-C`)
+    - `--noignore-dir`
   - Move hot code sections into an optional XS module
   - Move `$opt->{...}` accesses into global/module-level/dynamic variables
   - `MatchGroup` (ala `IsGroup`)
