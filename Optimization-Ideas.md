@@ -8,4 +8,8 @@
     - `--noignore-dir`
   - Move hot code sections into an optional XS module
   - Move `$opt->{...}` accesses into global/module-level/dynamic variables
-  - `MatchGroup` (ala `IsGroup`)
+  - Implement hot code in XS?
+  - Try on large codebases (android, linux kernel)
+  - How much overhead is incurred unpacking `@_`?
+  - Use blessed array references rather than hash references for objects?
+  - How expensive is `local $opt_...`?  Can we eliminate some to our benefit?
