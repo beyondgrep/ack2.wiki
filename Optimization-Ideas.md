@@ -13,3 +13,4 @@
   - How much overhead is incurred unpacking `@_`?
   - Use blessed array references rather than hash references for objects?
   - How expensive is `local $opt_...`?  Can we eliminate some to our benefit?
+  - We might be able to eliminate method calls to `filter` in the case of inverted filters and singleton collections
