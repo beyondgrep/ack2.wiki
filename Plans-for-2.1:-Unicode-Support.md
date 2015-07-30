@@ -4,6 +4,7 @@
   * See [#355](https://github.com/petdance/ack2/issues/355)
   * See [#437](https://github.com/petdance/ack2/issues/437)
   * See [#484](https://github.com/petdance/ack2/issues/484)
+  * See [#565](https://github.com/petdance/ack2/issues/565)
 
 Notes I had lying around:
 
