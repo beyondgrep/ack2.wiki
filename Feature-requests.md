@@ -65,3 +65,12 @@ $ ack -H -C 1 z ~/.garbage
 ```
 
 I've already implemented this feature in my own repo: https://github.com/h3xx/ack2/tree/feature-color-separator
+
+## Options to suppress and/or tabularize line numbers
+
+Consider `--[no-?]line-number` and `--initial-tab` for tabular neatness.
+
+I note that Gnu Grep has ​`-T​ ​--initial-tab`​​ to insert tab after Line Number to make alignments work
+but does not support the obvious ​`--no-line-number` override (possibly as `--no-filename` will do that in the only case that matters for them? ).
+
+(Right aligning line numbers could also tabularize, but too many edge cases.)  (GH #517)
