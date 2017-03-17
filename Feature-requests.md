@@ -20,6 +20,8 @@ Tell ack not to bother with really huge files.
 
 For when you don't want to descend the whole tree, but `-n` is too restrictive.
 
+## Allow files without an extension to be recognized as a distinct type.
+
 # Input
 
 ## Allow acking of compressed files and archives
