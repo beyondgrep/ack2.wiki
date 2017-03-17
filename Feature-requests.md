@@ -41,6 +41,13 @@ A user with an unsupported VCS (or no VCS, like an admin in /etc) would put a .a
 
 A user who wants to operate on part of the project dir (src or lib) would put a .ackrc file in the project top with `--default-directory=src`  (GH #310)
 
+## Sort input files by modified time
+
+    --sort-by-date
+    --sort-by-date-desc
+
+(GH #58)
+
 # Input
 
 ## Allow acking of compressed files and archives
