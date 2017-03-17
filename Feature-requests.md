@@ -2,6 +2,12 @@ These are all features that we are not implementing now.
 
 This is not to say that we might not add them in the future, just that they're not being done now.
 
+# File selection
+
+## Resurrect Win32 globbing expansion support 
+
+ack 1.96 had this through File::Glob/bsd_glob.  (GH #377)
+
 # Input
 
 ## Allow acking of compressed files and archives
