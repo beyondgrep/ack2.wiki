@@ -38,6 +38,10 @@ So I would add to my .ackrc:
 
 --stop-after-n-lines=100 would cause ack to stop searching a file after x lines. This is handy for searching a long list of large HTML files when all you want to see is the meta data for each file.
 
+## Option to set input record separator
+
+It would be nice to be able to specify the input record separator, so that files which have long lines can still be acked effectively (e.g. minified javascript, XML, JSON, etc.)  (GH #366)
+
 # Output
 
 ## Color code output based on the type of the file
@@ -86,3 +90,9 @@ but does not support the obvious ​`--no-line-number` override (possibly as `--
 Searching for a term in source files displays matching lines as expected, however it's common for matched lines to start with a large amount of whitespace.
 
 Is it possible to print matching lines with leading whitespace removed? I suppose it would need to be unless the leading whitespace is part of the matching text in the line.  (GH #386)
+
+## Single-line files just report match or not, if they are big
+
+Various programs produce text files all on a single line. These files can be quite big. If you search them with ack and it finds a match, then it prints the whole file contents.
+
+If a file has just a single line and that line is more than, say, 1000 characters long, then ack should suppress its normal printout of matching lines and just say 'Single-line text file X matches'.  (GH #345)
