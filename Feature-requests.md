@@ -8,17 +8,17 @@ This is not to say that we might not add them in the future, just that they're n
 
 I would suggest the following:
 
-    Let {.abc,.xyz} be the set of valid file extensions supported by a given ack type-set 'myset'.
-    In the presence of a type-add=myset:includecompressed:gz user option, transparently add {.abc.gz,.xyz.gz} to that set of valid file extensions.
-    Search all valid files (.abc,.abc.gz,.xyz,.xyz.gz) within the specified directory tree, transparently expanding compressed ones.
-    In the absence of gzip from the PATH, write something informative to stderr but don't abort. No change to ack exit statuses should result from implementing this RFE.
-    Consider whether to support compressed formats other than gzip or whether YAGNI.
+* Let {.abc,.xyz} be the set of valid file extensions supported by a given ack type-set 'myset'.
+* In the presence of a type-add=myset:includecompressed:gz user option, transparently add {.abc.gz,.xyz.gz} to that set of valid file extensions.
+* Search all valid files (.abc,.abc.gz,.xyz,.xyz.gz) within the specified directory tree, transparently expanding compressed ones.
+* In the absence of gzip from the PATH, write something informative to stderr but don't abort. No change to ack exit statuses should result from implementing this RFE.
+* Consider whether to support compressed formats other than gzip or whether YAGNI.
 
 So I would add to my .ackrc:
 
---type-add=elisp:includecompressed:gz
+    --type-add=elisp:includecompressed:gz
 
-...and ack would then transparently search all my elisp code as I want it to.  (GH #406 by @PhilHudson)
+...and ack would then transparently search all my elisp code as I want it to.  (GH #406)
 
 ## Provide an option in ack to only parse files passed to it.
 
