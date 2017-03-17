@@ -129,3 +129,11 @@ Is it possible to print matching lines with leading whitespace removed? I suppos
 Various programs produce text files all on a single line. These files can be quite big. If you search them with ack and it finds a match, then it prints the whole file contents.
 
 If a file has just a single line and that line is more than, say, 1000 characters long, then ack should suppress its normal printout of matching lines and just say 'Single-line text file X matches'.  (GH #345)
+
+# ackrc
+
+## Warn when invalid option comes from $PWD/.ackrc
+
+Scenario: I got the code for a project that I’m not familiar with yet. I attempt to start looking around with ack, but it's not working, giving the "Option '-a' is not valid in ack 2" error. After spending a bunch of time seeing how ack could be screwed up, figured out that there was a .ackrc file in the codebase itself which was specifying the option.
+
+Request: if there’s an invalid option and it didn’t come from the command-line, include the source of the option in the error. (GH #277)
