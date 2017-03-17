@@ -46,6 +46,14 @@ So I would add to my .ackrc:
 
 It would be nice to be able to specify the input record separator, so that files which have long lines can still be acked effectively (e.g. minified javascript, XML, JSON, etc.)  (GH #366)
 
+# Matching
+
+## Add --also-in-file functionality
+
+Let the user search for `cats` in all the files that also contain `dogs`.
+
+    ack cats --also-in-file=dogs
+
 # Output
 
 ## Color code output based on the type of the file
