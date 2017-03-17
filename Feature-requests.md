@@ -74,3 +74,9 @@ I note that Gnu Grep has ​`-T​ ​--initial-tab`​​ to insert tab after L
 but does not support the obvious ​`--no-line-number` override (possibly as `--no-filename` will do that in the only case that matters for them? ).
 
 (Right aligning line numbers could also tabularize, but too many edge cases.)  (GH #517)
+
+## Add a --trim to trim leading/trailing whitespace from output lines
+
+Searching for a term in source files displays matching lines as expected, however it's common for matched lines to start with a large amount of whitespace.
+
+Is it possible to print matching lines with leading whitespace removed? I suppose it would need to be unless the leading whitespace is part of the matching text in the line.  (GH #386)
