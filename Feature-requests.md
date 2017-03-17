@@ -130,6 +130,10 @@ Various programs produce text files all on a single line. These files can be qui
 
 If a file has just a single line and that line is more than, say, 1000 characters long, then ack should suppress its normal printout of matching lines and just say 'Single-line text file X matches'.  (GH #345)
 
+## Allow forcing of printing of the line number
+
+`-H` forces the printing of the filename (which implies printing of the line number), and grep has `-n` to print the line numbers only. Do we need an equivalent to grep's `-n`?   (GH #196)
+
 # ackrc
 
 ## Warn when invalid option comes from $PWD/.ackrc
