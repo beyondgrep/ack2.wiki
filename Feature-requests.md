@@ -56,7 +56,7 @@ If ack knows --perl from --php from --sql, maybe ack could color code the search
 
 If ack finds a match in e.g. minified js file, or other files with just one or few very long lines, it will flood the output with the contents of the file and likely push all useful matches off-screen.
 
-I would like an option to either ignore such matches altogether (maybe list the file name), or possibly to only show some number of characters worth of context around the match.  (GH #596)
+I would like an option to either ignore such matches altogether (maybe list the file name), or possibly to only show some number of characters worth of context around the match.  (GH #596, GH #357)
 
 ## Enable colorizing of context line separator characters
 
