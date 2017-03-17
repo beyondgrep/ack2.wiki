@@ -16,6 +16,10 @@ Tell ack not to bother with really huge files.
 
 `ack -x` takes a list of files that ack will search, kind of like `xargs`.  It also doesn't pay any attention to `--type`.  A request has come in to have `-x` respect `--type`.  (GH #614)
 
+## Add a `--max-depth` option
+
+For when you don't want to descend the whole tree, but `-n` is too restrictive.
+
 # Input
 
 ## Allow acking of compressed files and archives
