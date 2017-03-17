@@ -8,6 +8,14 @@ This is not to say that we might not add them in the future, just that they're n
 
 ack 1.96 had this through File::Glob/bsd_glob.  (GH #377)
 
+## --min-file-size, --max-file-size
+
+Tell ack not to bother with really huge files.
+
+## Provide an option in ack to only parse files passed to it.
+
+`ack -x` takes a list of files that ack will search, kind of like `xargs`.  It also doesn't pay any attention to `--type`.  A request has come in to have `-x` respect `--type`.  (GH #614)
+
 # Input
 
 ## Allow acking of compressed files and archives
@@ -26,17 +34,9 @@ So I would add to my .ackrc:
 
 ...and ack would then transparently search all my elisp code as I want it to.  (GH #406)
 
-## Provide an option in ack to only parse files passed to it.
-
-`ack -x` takes a list of files that ack will search, kind of like `xargs`.  It also doesn't pay any attention to `--type`.  A request has come in to have `-x` respect `--type`.  (GH #614)
-
 ## --stop-after-n-lines
 
 --stop-after-n-lines=100 would cause ack to stop searching a file after x lines. This is handy for searching a long list of large HTML files when all you want to see is the meta data for each file.
-
-## --min-file-size, --max-file-size
-
-Tell ack not to bother with really huge files.
 
 # Output
 
