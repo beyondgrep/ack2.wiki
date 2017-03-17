@@ -75,6 +75,10 @@ Let the user search for `cats` in all the files that also contain `dogs`.
 
     ack cats --also-in-file=dogs
 
+## Implement "second search within context"
+
+See the "Compound Expressions" section on http://www.incava.org/projects/glark. I was asked at work if ack supported this today, and since it would also provide an alternative solution to the "search for two things within the same line" FAQ, I think this would make a welcome addition to ack.
+
 # Output
 
 ## Color code output based on the type of the file
@@ -133,6 +137,10 @@ If a file has just a single line and that line is more than, say, 1000 character
 ## Allow forcing of printing of the line number
 
 `-H` forces the printing of the filename (which implies printing of the line number), and grep has `-n` to print the line numbers only. Do we need an equivalent to grep's `-n`?   (GH #196)
+
+## Allow JSON output
+
+http://thomashunter.name/blog/linux-cli-apps-should-have-a-json-flag/ (GH #69)
 
 # ackrc
 
