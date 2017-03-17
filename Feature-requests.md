@@ -24,6 +24,14 @@ So I would add to my .ackrc:
 
 `ack -x` takes a list of files that ack will search, kind of like `xargs`.  It also doesn't pay any attention to `--type`.  A request has come in to have `-x` respect `--type`.  (GH #614)
 
+## --stop-after-n-lines
+
+--stop-after-n-lines=100 would cause ack to stop searching a file after x lines. This is handy for searching a long list of large HTML files when all you want to see is the meta data for each file.
+
+## --min-file-size, --max-file-size
+
+Tell ack not to bother with really huge files.
+
 # Output
 
 ## Color code output based on the type of the file
